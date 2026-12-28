@@ -1,0 +1,16 @@
+name: MANOS ISO
+on: [workflow_dispatch]
+jobs:
+  iso:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
+      - name: Build in Debian 13
+        run: docker run --rm --privileged -v "$PWD:/src" -w /src debian:trixie bash -c 'apt-get update && apt-get install -y live-build && bash scripts/build.sh'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MANOS-iso
+          path: build/MANOS-0.1.0-amd64.iso*
+          if-no-files-found: error
