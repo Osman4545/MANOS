@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=MANOS System Monitor
+Name[tr]=MANOS Sistem İzleyici
+Exec=python3 /usr/lib/manos/manos.py monitor
+Icon=manos-monitor
+Categories=System;

@@ -1,0 +1,21 @@
+Window.SetBackgroundTopColor(0.02, 0.02, 0.07);
+Window.SetBackgroundBottomColor(0.05, 0.03, 0.15);
+logo = Sprite(Image("logo.png"));
+logo.SetX(Window.GetWidth() / 2 - 128);
+logo.SetY(Window.GetHeight() / 2 - 128);
+t = 0;
+fun refresh() { t++; logo.SetOpacity(0.65 + 0.35 * Math.Sin(t / 12)); }
+Plymouth.SetRefreshFunction(refresh);
+
+fun ask(prompt, stars) {
+  msg = Sprite(Image.Text(prompt + " " + stars, 1, 1, 1));
+  msg.SetX(Window.GetWidth() / 2 - 150);
+  msg.SetY(Window.GetHeight() / 2 + 160);
+  global.msg = msg;
+}
+fun password(prompt, bullets) {
+  s = "";
+  for (i = 0; i < bullets; i++) s += "*";
+  ask(prompt, s);
+}
+Plymouth.SetDisplayPasswordFunction(password);

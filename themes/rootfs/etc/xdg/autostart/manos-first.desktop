@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=MANOS First Login
+Exec=sh /usr/share/manos/first-login.sh
+OnlyShowIn=KDE;

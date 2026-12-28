@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=MANOS Software Center
+Name[tr]=MANOS Yazılım Merkezi
+Exec=python3 /usr/lib/manos/manos.py software
+Icon=manos-software
+Categories=System;

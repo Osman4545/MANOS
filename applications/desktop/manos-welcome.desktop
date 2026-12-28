@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=MANOS Welcome
+Name[tr]=MANOS Hoş Geldiniz
+Exec=python3 /usr/lib/manos/manos.py welcome
+Icon=manos-welcome
+Categories=System;

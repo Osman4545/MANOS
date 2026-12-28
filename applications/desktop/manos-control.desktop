@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=MANOS Control Center
+Name[tr]=MANOS Kontrol Merkezi
+Exec=python3 /usr/lib/manos/manos.py control
+Icon=manos-control
+Categories=System;

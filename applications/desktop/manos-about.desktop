@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=MANOS About
+Name[tr]=MANOS Hakkında
+Exec=python3 /usr/lib/manos/manos.py about
+Icon=manos-about
+Categories=System;

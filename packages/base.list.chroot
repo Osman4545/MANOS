@@ -1,0 +1,6 @@
+live-boot live-config live-config-systemd systemd-sysv sudo locales console-setup keyboard-configuration
+linux-image-amd64 linux-headers-amd64 intel-microcode
+grub-pc-bin grub-efi-amd64-bin grub-efi-amd64-signed shim-signed efibootmgr
+firmware-linux firmware-linux-nonfree firmware-amd-graphics firmware-realtek firmware-iwlwifi firmware-atheros firmware-brcm80211 firmware-mediatek
+network-manager wpasupplicant bluez pipewire-audio wireplumber rfkill pciutils usbutils
+curl ca-certificates git unattended-upgrades

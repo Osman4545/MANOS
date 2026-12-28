@@ -1,0 +1,6 @@
+kde-plasma-desktop sddm kwin-x11 plasma-session-x11 plasma-workspace-wayland
+plasma-nm plasma-pa bluedevil powerdevil kscreen plasma-discover plasma-discover-backend-flatpak flatpak
+dolphin konsole kate ark firefox-esr firefox-esr-l10n-tr task-turkish task-turkish-kde-desktop
+plymouth plymouth-themes librsvg2-bin fonts-noto
+python3 python3-pyqt6 polkitd pkexec qdbus-qt6 brightnessctl
+calamares calamares-settings-debian

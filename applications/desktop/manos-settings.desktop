@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=MANOS Settings
+Name[tr]=MANOS Ayarlar
+Exec=python3 /usr/lib/manos/manos.py settings
+Icon=manos-settings
+Categories=System;

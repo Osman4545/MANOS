@@ -1,0 +1,1 @@
+{"KPackageStructure": "Plasma/Applet", "X-Plasma-API-Minimum-Version": "6.0", "KPlugin": {"Id": "org.manos.dock", "Name": "MANOS Dock", "Icon": "manos-welcome", "Version": "0.1.0"}}

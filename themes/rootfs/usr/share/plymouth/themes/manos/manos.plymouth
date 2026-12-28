@@ -1,0 +1,6 @@
+[Plymouth Theme]
+Name=MANOS
+ModuleName=script
+[script]
+ImageDir=/usr/share/plymouth/themes/manos
+ScriptFile=/usr/share/plymouth/themes/manos/manos.script
